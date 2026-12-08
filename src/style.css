@@ -90,3 +90,13 @@ canvas {
 #info .credits {
   opacity: 0.7;
 }
+
+#info .help {
+  padding-bottom: 6px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+#info ul {
+  max-height: 30vh;
+  overflow-y: auto;
+}
