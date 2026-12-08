@@ -4,10 +4,23 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>my-threejs-app</title>
+    <title>Winter camp – glTF + environment map</title>
   </head>
   <body>
     <div id="app"></div>
+    <div id="loading">
+      <p>Loading winter camp…</p>
+      <div class="track"><div class="bar"></div></div>
+    </div>
+    <div id="info">
+      <h1>Winter camp</h1>
+      <p>1 unit = 1 m. Axes helper = 1 m. Sizes: W × H × D.</p>
+      <ul></ul>
+      <p class="credits">
+        Models, HDR &amp; textures:
+        <a href="https://polyhaven.com" target="_blank">Poly Haven</a> (CC0)
+      </p>
+    </div>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>

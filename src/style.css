@@ -23,3 +23,70 @@ body {
 canvas {
   display: block;
 }
+
+#loading {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  gap: 12px;
+  background: #1b2a41;
+  color: #fff;
+  text-align: center;
+  transition: opacity 0.6s;
+}
+
+#loading.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+#loading .track {
+  width: 240px;
+  height: 6px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.2);
+  overflow: hidden;
+}
+
+#loading .bar {
+  width: 0;
+  height: 100%;
+  background: #fff;
+  transition: width 0.2s;
+}
+
+#info {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  max-width: 260px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: rgba(15, 22, 34, 0.7);
+  color: #e8eef5;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+#info h1 {
+  margin: 0 0 4px;
+  font-size: 16px;
+}
+
+#info p {
+  margin: 4px 0;
+}
+
+#info ul {
+  margin: 6px 0;
+  padding-left: 18px;
+}
+
+#info a {
+  color: #9cc7ff;
+}
+
+#info .credits {
+  opacity: 0.7;
+}
