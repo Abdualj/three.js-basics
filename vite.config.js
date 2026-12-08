@@ -5,4 +5,8 @@ export default {
     outDir: 'dist',
   },
   base: './',
+  server: {
+    port: 5280,
+    strictPort: true,
+  },
 };

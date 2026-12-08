@@ -5,7 +5,7 @@ import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 let camera, scene, renderer, controls;
 let snowman, pointLight, snowfall;
 
-const clock = new THREE.Clock();
+const timer = new THREE.Timer();
 
 init();
 
@@ -44,7 +44,7 @@ function init() {
   renderer.setPixelRatio(window.devicePixelRatio);
   renderer.setSize(window.innerWidth, window.innerHeight);
   renderer.shadowMap.enabled = true;
-  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  renderer.shadowMap.type = THREE.PCFShadowMap;
   renderer.setAnimationLoop(animate);
   container.appendChild(renderer.domElement);
 
@@ -221,9 +221,10 @@ function onWindowResize() {
   renderer.setSize(window.innerWidth, window.innerHeight);
 }
 
-function animate() {
-  const delta = clock.getDelta();
-  const time = clock.elapsedTime;
+function animate(timestamp) {
+  timer.update(timestamp);
+  const delta = timer.getDelta();
+  const time = timer.getElapsed();
 
   // Orbit the warm light around the snowman
   pointLight.position.set(
